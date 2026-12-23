@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer retention desk</title>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Customer retention desk</h1>
+    <p>Enter a customer’s details to see how likely they are to leave.</p>
+  </header>
+  <main>
+    <form id="form">
+      <fieldset id="who"><legend>Customer</legend>
+        <label>Senior citizen
+          <select name="SeniorCitizen"><option value="0">No</option><option value="1">Yes</option></select>
+        </label>
+      </fieldset>
+      <fieldset id="services"><legend>Services</legend></fieldset>
+      <fieldset id="account"><legend>Account</legend>
+        <label>Months with us <input name="tenure" type="number" min="0" max="72" value="5" required></label>
+        <label>Monthly charges ($) <input name="MonthlyCharges" type="number" min="0" max="200" step="0.05" value="85" required></label>
+      </fieldset>
+      <button>Check churn risk</button>
+    </form>
+    <aside aria-live="polite">
+      <p id="score">–</p>
+      <div class="meter"><span id="fill"></span><i id="mark"></i></div>
+      <p id="verdict">Your result will appear here.</p>
+      <ul id="reasons"></ul>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
