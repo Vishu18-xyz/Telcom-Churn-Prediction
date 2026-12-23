@@ -64,4 +64,4 @@ def predict(customer: Customer):
 
 
 # Keep this last so it does not hide the routes above
-app.mount("/", StaticFiles(directory=BASE / "static", html=True), name="static")
+app.mount("/", StaticFiles(directory=BASE / "frontend", html=True), name="static")
