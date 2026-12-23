@@ -9,7 +9,7 @@
 
 🎯 ROC-AUC **0.848** &nbsp;|&nbsp; 🔍 Recall **73%** &nbsp;|&nbsp; ⚖️ Threshold **0.35**
 
-**🚀 Live demo:** _add your Render link here_
+**🚀 Live demo:** https://telcom-churn-prediction-06ud.onrender.com/
 
 [Problem](#-problem) • [Features](#-features) • [How it works](#-how-it-works) • [Results](#-results) • [Run locally](#-run-locally) • [API](#-api)
 
